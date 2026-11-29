@@ -92,7 +92,8 @@ const SITE_URL = (
 
 const OG_DEFAULTS = {
   title: "Hoksong & Sievmey · Wedding Invitation",
-  description: "We warmly invite you to celebrate our wedding.",
+  description:
+    "We warmly invite you to celebrate our wedding. Find the date, location and photos of our special day.",
   url: `${SITE_URL}/`,
 };
 
@@ -102,7 +103,7 @@ function buildOg(guest) {
   return {
     ...OG_DEFAULTS,
     title: `${guest.name}, you're invited · Hoksong & Sievmey Wedding`,
-    description: `Dear ${guest.name}, we warmly invite you to celebrate our wedding.`,
+    description: `Dear ${guest.name}, we warmly invite you to celebrate our wedding. Find the date, location and photos of our special day.`,
     url: `${SITE_URL}/guest/${encodeURIComponent(guest.token)}`,
   };
 }
