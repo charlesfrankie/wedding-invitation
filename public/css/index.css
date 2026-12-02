@@ -1518,6 +1518,27 @@ iframe {
   max-width: min(calc(100vw - 24px), 440px);
 }
 
+.contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 24px 16px calc(0px + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.contacts a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+}
+.contacts .kh {
+  font-family: "Battambang", "Kantumruy Pro", sans-serif;
+}
+
 @media (max-height: 480px) and (orientation: landscape) {
   .s {
     min-height: auto;
@@ -1656,6 +1677,15 @@ iframe {
     width: 58px;
     height: 58px;
   }
+  .contacts {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px 28px;
+    padding: 28px 24px calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  .contacts a {
+    font-size: 1.05rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -1688,6 +1718,13 @@ iframe {
   }
   .etitle .e {
     font-size: 1.4rem;
+  }
+  .contacts {
+    gap: 12px 40px;
+    padding: 32px 32px calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  .contacts a {
+    font-size: 1.125rem;
   }
 }
 
@@ -1783,6 +1820,13 @@ iframe {
   .gallery button:hover {
     transform: scale(1.02);
   }
+  .contacts {
+    gap: 12px 56px;
+    padding: 40px 48px calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  .contacts a {
+    font-size: 1.2rem;
+  }
 }
 
 @media (min-width: 1440px) {
@@ -1792,6 +1836,13 @@ iframe {
   .s {
     padding-left: 10rem;
     padding-right: 10rem;
+  }
+  .contacts {
+    gap: 12px 72px;
+    padding: 48px 64px calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+  .contacts a {
+    font-size: 1.3rem;
   }
 }
 

@@ -412,6 +412,14 @@
         <h2 class="kq-h" data-ui="khqrTitle"></h2>
         <p class="kq-p" data-ui="khqrText"></p>
         <div class="kq-grid" id="khqrGrid"></div>
+        <div class="contacts" aria-label="Contact">
+          <a href="tel:+85577611210"
+            >077 611 210 <span class="kh">(កូនក្រមុំ)</span></a
+          >
+          <a href="tel:+85587713113"
+            >087 713 113 <span class="kh">(កូនកំលោះ)</span></a
+          >
+        </div>
       </section>
     </main>
 
@@ -449,20 +457,20 @@
     <script src="/js/script.js"></script>
     <script>
       // Blocks the right-click menu and the usual shortcuts
-      document.addEventListener("contextmenu", (e) => e.preventDefault());
+      // document.addEventListener("contextmenu", (e) => e.preventDefault());
 
-      document.addEventListener("keydown", (e) => {
-        const key = e.key.toLowerCase();
-        if (
-          e.key === "F12" ||
-          (e.ctrlKey && e.shiftKey && ["i", "j", "c"].includes(key)) || // Win/Linux
-          (e.metaKey && e.altKey && ["i", "j", "c"].includes(key)) || // Mac
-          (e.ctrlKey && key === "u") || // view source
-          (e.metaKey && key === "u")
-        ) {
-          e.preventDefault();
-        }
-      });
+      // document.addEventListener("keydown", (e) => {
+      //   const key = e.key.toLowerCase();
+      //   if (
+      //     e.key === "F12" ||
+      //     (e.ctrlKey && e.shiftKey && ["i", "j", "c"].includes(key)) || // Win/Linux
+      //     (e.metaKey && e.altKey && ["i", "j", "c"].includes(key)) || // Mac
+      //     (e.ctrlKey && key === "u") || // view source
+      //     (e.metaKey && key === "u")
+      //   ) {
+      //     e.preventDefault();
+      //   }
+      // });
     </script>
   </body>
 </html>
