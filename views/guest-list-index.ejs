@@ -17,6 +17,8 @@
       <p><a class="export" href="/guest-list/export">Export to Excel (CSV)</a></p>
       <% } %>
 
+      <p><a href="/guest-link-generator">Back to guest link generator</a></p>
+
       <% if (guests.length) { %>
       <table>
         <thead>
@@ -56,8 +58,6 @@
       <% } else { %>
       <p>No guests have been saved yet. Add guests using the <a href="/guest-link-generator">guest link generator</a>.</p>
       <% } %>
-
-      <p><a href="/guest-link-generator">Back to guest link generator</a></p>
     </main>
 
     <script>
